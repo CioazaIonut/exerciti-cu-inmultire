@@ -33,3 +33,13 @@ console.log($rezultatDoi);
 
 // Verificarea dacă un număr este multiplu de altul:
 
+// Înmulțirea numerelor dintr-un array:
+
+// Înmulțirea și afișarea rezultatului 
+// pentru mai multe perechi de numere:
+
+// Înmulțirea a numere citite de la utilizator și 
+// verificarea dacă rezultatul depășește un anumit prag:
+
+// Înmulțirea numerelor de la 1 până la un anumit număr și 
+// afișarea fiecărei înmulțiri:
